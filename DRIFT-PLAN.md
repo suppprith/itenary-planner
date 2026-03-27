@@ -1,52 +1,6 @@
 # Drift — AI-Powered A-Z Itinerary Planner
 
-**Status:** Product plan approved. Technical plan v1 — Awaiting review.
-
----
-
-## Decisions Made
-
-| Decision                                | Choice                                                     |
-| --------------------------------------- | ---------------------------------------------------------- |
-| Name                                    | Drift                                                      |
-| Quick plan shortcut                     | Yes                                                        |
-| Itinerary editing (drag/reorder/manual) | In V1                                                      |
-| Multi-city trips                        | In V1                                                      |
-| Content moderation                      | Not needed for V1                                          |
-| AI                                      | Gemini Flash (free) for everything, Claude as upgrade path |
-| Backend                                 | Hono on Cloudflare Workers (separate repo)                 |
-| Frontend                                | Next.js + shadcn + Tailwind on Vercel                      |
-| Database                                | Supabase (Auth + Postgres)                                 |
-| Autocomplete                            | Mapbox Geocoding (free)                                    |
-| Maps                                    | Mapbox GL JS (free)                                        |
-| Target                                  | Global travelers, mobile-first                             |
-| Monetization                            | Free forever, affiliate + in-app booking commissions       |
-| In-app booking                          | In V1 (flights, hotels, experiences — embedded checkout)   |
-| Gamification / Lore system              | In V1 (challenges, points, levels, rewards)                |
-| During-trip companion                   | In V1 (live tracking, notifications, check-ins)            |
-
----
-
-## 1. Product Name Options
-
-Abstract, one-word, startup-grade — not fluffy/AI-sounding:
-
-| Name    | Domain check needed         | Why it works                                                   |
-| ------- | --------------------------- | -------------------------------------------------------------- |
-| Drift   | drift.travel / getdrift.app | Evokes wandering, exploration — not corporate                  |
-| Roam    | roam.so / getroam.app       | Travel-adjacent without being literal, memorable               |
-| Slate   | slate.travel                | Clean, implies a blank slate you fill with plans               |
-| Wayfind | wayfind.app                 | Implies navigation + discovery, one compound word              |
-| Tread   | tread.travel                | Footsteps, paths, grounded — works for local-first positioning |
-| Stint   | stint.app                   | Short for "a stint somewhere" — punchy, unique                 |
-| Amble   | amble.travel                | Means to walk at a relaxed pace — fits the "local friend" vibe |
-| Verso   | verso.travel                | Latin root meaning "to turn / journey" — elegant, abstract     |
-
-**Recommendation:** Drift or Roam — both are one-syllable, instantly memorable, and don't scream "AI travel bot."
-
----
-
-## 2. One-Line Positioning
+## 1. One-Line Positioning
 
 > "Plan it. Book it. Live it. Complete the lore. — Your entire trip, from first search to last photo, in one app."
 
@@ -56,7 +10,7 @@ Abstract, one-word, startup-grade — not fluffy/AI-sounding:
 
 ---
 
-## 3. Target Audience
+## 2. Target Audience
 
 **Primary:** Global travelers, any origin → any destination.
 
@@ -71,7 +25,7 @@ Abstract, one-word, startup-grade — not fluffy/AI-sounding:
 
 ---
 
-## 4. User Flow — The Full Journey
+## 3. User Flow — The Full Journey
 
 ### Step 1 — The Hook (Destination + Origin)
 
@@ -261,7 +215,7 @@ If a venue isn't on any booking platform, the activity card shows a "Call to boo
 
 ---
 
-## 5. Map Experience
+## 4. Map Experience
 
 ### Pin System by Category
 
@@ -282,7 +236,7 @@ If a venue isn't on any booking platform, the activity card shows a "Call to boo
 
 ---
 
-## 6. Post-Generation Features
+## 5. Post-Generation Features
 
 | Feature             | Description                                                                                               |
 | ------------------- | --------------------------------------------------------------------------------------------------------- |
@@ -337,7 +291,7 @@ Every activity card in the generated itinerary has a **"See alternatives"** butt
 
 ---
 
-## 7. The In-Trip Ecosystem & Drift Lore (Gamification)
+## 6. The In-Trip Ecosystem & Drift Lore (Gamification)
 
 Drift is not just a planner; it is an active companion during the trip. The "Live Mode" and "Drift Lore" system turn a static itinerary into an interactive, rewarding game. This is the core differentiator that makes Drift an ecosystem rather than a utility.
 
@@ -369,7 +323,7 @@ To make trips memorable, Drift generates destination-specific "Lore"—challenge
 
 ---
 
-## 8. User Profiles & Community Library
+## 7. User Profiles & Community Library
 
 ### User Profiles
 
@@ -396,7 +350,7 @@ To make trips memorable, Drift generates destination-specific "Lore"—challenge
 
 ---
 
-## 9. Monetization Strategy
+## 8. Monetization Strategy
 
 **Philosophy:** Free forever for core product. Monetize through value-adds and affiliate revenue.
 
@@ -447,7 +401,7 @@ This is zero-effort recurring revenue — every itinerary generated is a potenti
 
 ---
 
-## 10. The "Local Intelligence" Differentiator
+## 9. The "Local Intelligence" Differentiator
 
 This is the core product moat. What makes this feel like a local friend planned your trip:
 
@@ -470,7 +424,7 @@ This two-pass approach is the single biggest quality differentiator vs every oth
 
 ---
 
-## 11. What Competitors Get Wrong (And How This Wins)
+## 10. What Competitors Get Wrong (And How This Wins)
 
 | Competitor            | What they do                      | Where they fail                                                                                                                              | How we win                                                                                  |
 | --------------------- | --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
@@ -484,7 +438,7 @@ This two-pass approach is the single biggest quality differentiator vs every oth
 
 ---
 
-## 12. Key Product Principles
+## 11. Key Product Principles
 
 1. **Ecosystem, not a tool** — Drift isn't a planner you abandon after booking. It's your companion before, during, and after the trip.
 2. **Local > Tourist** — every recommendation must pass "would a local be embarrassed by this?"
@@ -500,7 +454,7 @@ This two-pass approach is the single biggest quality differentiator vs every oth
 
 ---
 
-## 13. MVP Feature Scope (Full V1)
+## 12. MVP Feature Scope (Full V1)
 
 ### Included in V1
 
@@ -545,7 +499,7 @@ This two-pass approach is the single biggest quality differentiator vs every oth
 
 ---
 
-## 14. Success Metrics (What "Working" Looks Like)
+## 13. Success Metrics (What "Working" Looks Like)
 
 | Metric                                  | Target (3 months post-launch)           |
 | --------------------------------------- | --------------------------------------- |
@@ -559,7 +513,7 @@ This two-pass approach is the single biggest quality differentiator vs every oth
 
 ---
 
-## 15. Open Questions / Decisions Still Needed
+## 14. Open Questions / Decisions Still Needed
 
 1. **Product name** — shortlist provided above (Drift, Roam, Slate, Verso, etc.). Need to check domain availability and pick one.
 2. **Onboarding length vs completion rate** — the 9-part traveler profile is thorough but long. Should we offer a "Quick plan" option that skips to interests with smart defaults? **Recommendation:** Yes, offer both paths.
